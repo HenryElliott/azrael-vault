@@ -1,0 +1,36 @@
+{
+  "name": "@azrael-vault/search",
+  "version": "0.1.0",
+  "description": "Full-text search for Azrael Vault using Tantivy WASM",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "lint": "eslint src --ext .ts",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "tantivy": "^0.20.0",
+    "tantivy-wasm": "^0.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.0",
+    "eslint": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0"
+  },
+  "keywords": [
+    "search",
+    "tantivy",
+    "wasm",
+    "full-text",
+    "indexing"
+  ],
+  "author": "Azrael Vault Team",
+  "license": "MIT"
+}
